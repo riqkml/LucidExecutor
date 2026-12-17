@@ -1,0 +1,7 @@
+{
+  "note": "Pinned versions of the native Luau tooling vendored in resources/bin. Keep in sync with docs/THIRD_PARTY.md.",
+  "luau": "0.750",
+  "luau-analyze": "0.750",
+  "stylua": "2.7.0",
+  "selene": "0.33.0"
+}
